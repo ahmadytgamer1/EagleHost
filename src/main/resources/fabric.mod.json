@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "eaglehub",
+  "version": "${version}",
+  "name": "EagleHub",
+  "description": "Modern icy-blue glassmorphic client mod menu with animated glowing borders, 37 modules, live themes, presets, and a draggable HUD editor.",
+  "authors": ["EagleHub"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.eaglehub.EagleHubClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.139.0"
+  }
+}
